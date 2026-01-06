@@ -1,0 +1,1006 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#0f2a2e" />
+  <title>A Quiet Whisper in the Rockies | Equine-Assisted Therapy in Calhan, Colorado</title>
+  <meta name="description" content="Equine-assisted therapy in Calhan, Colorado with Mary Lee Churchill, LPC, and her horses Brandy, Scarlett, and Dove. A calm space to reconnect, regulate, and heal—at your pace." />
+
+  <!-- Open Graph (safe placeholders until domain is chosen) -->
+  <meta property="og:title" content="A Quiet Whisper in the Rockies" />
+  <meta property="og:description" content="Equine-assisted therapy in Calhan, Colorado—guided by Mary Lee Churchill, LPC, and three remarkable horses." />
+  <meta property="og:type" content="website" />
+
+  <!-- Simple favicon (mountain emoji) -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8F%94%EF%B8%8F%3C/text%3E%3C/svg%3E">
+
+  <!-- Fonts (optional; remove if you want 100% local) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500,650&family=Inter:wght@350;450;600&display=swap" rel="stylesheet" />
+
+  <style>
+    :root{
+      /* Therapy + mountains palette */
+      --ink: #0b1f22;            /* deep evergreen */
+      --ink-2:#163438;
+      --paper:#fbfaf6;          /* warm snow */
+      --mist:#eef3f1;           /* alpine mist */
+      --sage:#5e7c73;           /* calming sage */
+      --pine:#0f2a2e;           /* pine */
+      --sky:#77a6b6;            /* mountain sky */
+      --clay:#caa07a;           /* warm earth */
+      --gold:#d7b35c;           /* subtle sunlight */
+      --line: rgba(11,31,34,.14);
+      --shadow: 0 18px 50px rgba(11,31,34,.12);
+      --radius: 18px;
+      --radius-lg: 28px;
+      --max: 1120px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body{
+      margin:0;
+      color:var(--ink);
+      background: radial-gradient(1100px 700px at 20% -10%, rgba(119,166,182,.30), transparent 60%),
+                  radial-gradient(900px 700px at 95% 5%, rgba(215,179,92,.18), transparent 60%),
+                  linear-gradient(180deg, var(--paper), var(--mist) 55%, #f3f6f4);
+      font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      line-height:1.5;
+    }
+
+    /* Accessibility */
+    .skip-link{
+      position:absolute; left:-999px; top:12px;
+      background: var(--pine); color: #fff; padding:10px 14px;
+      border-radius: 10px; z-index: 9999;
+    }
+    .skip-link:focus{ left:12px; }
+
+    /* Layout */
+    .wrap{ width:min(var(--max), calc(100% - 40px)); margin-inline:auto; }
+
+    /* Top nav */
+    header{
+      position: sticky; top: 0; z-index: 50;
+      backdrop-filter: blur(10px);
+      background: rgba(251,250,246,.72);
+      border-bottom: 1px solid rgba(11,31,34,.08);
+    }
+    .nav{
+      display:flex; align-items:center; justify-content:space-between;
+      padding: 14px 0;
+      gap: 16px;
+    }
+    .brand{
+      display:flex; align-items:center; gap:10px;
+      text-decoration:none; color: var(--ink);
+      min-width: 220px;
+    }
+    .mark{
+      width: 38px; height: 38px; border-radius: 12px;
+      background:
+        linear-gradient(135deg, rgba(119,166,182,.35), rgba(94,124,115,.35)),
+        radial-gradient(120% 120% at 20% 10%, rgba(215,179,92,.28), transparent 55%),
+        #e7efec;
+      border: 1px solid rgba(11,31,34,.12);
+      box-shadow: 0 10px 24px rgba(11,31,34,.10);
+      position: relative;
+      overflow:hidden;
+    }
+    /* tiny mountain line icon */
+    .mark svg{ position:absolute; inset:0; width:100%; height:100%; opacity:.9; }
+    .brand .title{
+      font-family: Fraunces, serif;
+      font-size: 15px;
+      letter-spacing:.2px;
+      line-height:1.1;
+    }
+    .brand .subtitle{
+      font-size: 12px;
+      color: rgba(11,31,34,.72);
+      margin-top: 2px;
+    }
+
+    nav ul{
+      list-style:none;
+      display:flex; align-items:center; gap: 18px;
+      padding:0; margin:0;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+    }
+    nav a{
+      text-decoration:none;
+      color: rgba(11,31,34,.76);
+      font-weight: 450;
+      font-size: 14px;
+      padding: 10px 10px;
+      border-radius: 12px;
+      transition: background .15s ease, color .15s ease;
+    }
+    nav a:hover{ background: rgba(94,124,115,.10); color: var(--ink); }
+    nav a:focus-visible{
+      outline: 3px solid rgba(119,166,182,.55);
+      outline-offset: 3px;
+    }
+
+    .nav-cta{
+      display:flex; align-items:center; gap:10px;
+      flex: 0 0 auto;
+    }
+    .btn{
+      display:inline-flex; align-items:center; justify-content:center;
+      gap: 10px;
+      padding: 11px 14px;
+      border-radius: 14px;
+      font-weight: 600;
+      font-size: 14px;
+      text-decoration:none;
+      border: 1px solid rgba(11,31,34,.12);
+      box-shadow: 0 10px 30px rgba(11,31,34,.08);
+      transition: transform .12s ease, box-shadow .12s ease, background .12s ease;
+      user-select:none;
+      white-space: nowrap;
+    }
+    .btn:hover{ transform: translateY(-1px); box-shadow: 0 14px 36px rgba(11,31,34,.12); }
+    .btn.primary{
+      background: linear-gradient(135deg, #0f2a2e, #1f4a4f);
+      color: #fff;
+      border-color: rgba(255,255,255,.10);
+    }
+    .btn.ghost{
+      background: rgba(251,250,246,.55);
+      color: var(--ink);
+    }
+
+    /* Hero */
+    .hero{
+      padding: 56px 0 18px;
+      position: relative;
+    }
+    .hero-grid{
+      display:grid;
+      grid-template-columns: 1.25fr .75fr;
+      gap: 26px;
+      align-items: start;
+    }
+    @media (max-width: 920px){
+      .hero-grid{ grid-template-columns: 1fr; }
+      .nav{ flex-wrap: wrap; }
+      .brand{ min-width: unset; }
+    }
+
+    .hero-card{
+      background: rgba(251,250,246,.58);
+      border: 1px solid rgba(11,31,34,.10);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow);
+      padding: 34px 30px;
+      overflow:hidden;
+      position: relative;
+    }
+
+    /* subtle mountain illustration behind hero */
+    .hero-card::before{
+      content:"";
+      position:absolute; inset:-2px -2px auto -2px;
+      height: 190px;
+      background:
+        radial-gradient(260px 160px at 16% 30%, rgba(119,166,182,.22), transparent 70%),
+        radial-gradient(220px 180px at 52% 25%, rgba(94,124,115,.18), transparent 65%),
+        radial-gradient(260px 180px at 86% 30%, rgba(202,160,122,.20), transparent 70%);
+      pointer-events:none;
+    }
+
+    .kicker{
+      display:flex; align-items:center; gap:10px;
+      font-size: 13px;
+      color: rgba(11,31,34,.74);
+      letter-spacing:.2px;
+      margin-bottom: 14px;
+      position:relative;
+      z-index:1;
+    }
+    .pill{
+      display:inline-flex; align-items:center; gap:8px;
+      padding: 7px 10px;
+      border-radius: 999px;
+      border: 1px solid rgba(11,31,34,.12);
+      background: rgba(238,243,241,.55);
+      font-weight: 600;
+      color: rgba(11,31,34,.78);
+    }
+    .dot{
+      width: 8px; height: 8px; border-radius: 50%;
+      background: radial-gradient(circle at 35% 35%, #fff, rgba(255,255,255,.2)),
+                  linear-gradient(135deg, var(--gold), var(--sky));
+      box-shadow: 0 6px 14px rgba(11,31,34,.12);
+    }
+
+    h1{
+      margin: 0 0 14px;
+      font-family: Fraunces, serif;
+      font-size: clamp(38px, 4vw, 60px);
+      line-height: 1.02;
+      letter-spacing: -0.6px;
+      position:relative;
+      z-index:1;
+    }
+
+    /* “hanging line” effect for part of the title */
+    .hang{
+      display:inline-block;
+      position:relative;
+      padding-top: 12px;
+    }
+    .hang::before{
+      content:"";
+      position:absolute;
+      left: 12px;
+      top: -26px;
+      width: 1px;
+      height: 22px;
+      background: rgba(11,31,34,.22);
+    }
+    .hang::after{
+      content:"";
+      position:absolute;
+      left: 8px;
+      top: -30px;
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: rgba(11,31,34,.18);
+      box-shadow: 0 8px 18px rgba(11,31,34,.12);
+    }
+
+    .lead{
+      font-size: 16px;
+      color: rgba(11,31,34,.78);
+      max-width: 62ch;
+      margin: 0 0 22px;
+      position:relative;
+      z-index:1;
+    }
+
+    .hero-actions{
+      display:flex; gap: 12px; flex-wrap: wrap;
+      position:relative; z-index:1;
+    }
+
+    .trust-row{
+      display:flex; flex-wrap:wrap; gap:10px;
+      margin-top: 20px;
+      position:relative; z-index:1;
+    }
+    .chip{
+      display:inline-flex; align-items:center; gap:8px;
+      padding: 10px 12px;
+      border-radius: 14px;
+      background: rgba(238,243,241,.58);
+      border: 1px solid rgba(11,31,34,.10);
+      color: rgba(11,31,34,.78);
+      font-size: 13px;
+    }
+    .chip svg{ width: 16px; height: 16px; opacity: .85; }
+
+    /* Side panel */
+    .side{
+      display:flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .panel{
+      background: rgba(251,250,246,.58);
+      border: 1px solid rgba(11,31,34,.10);
+      border-radius: var(--radius-lg);
+      box-shadow: 0 18px 46px rgba(11,31,34,.08);
+      padding: 18px;
+    }
+
+    .profile{
+      display:grid;
+      grid-template-columns: 64px 1fr;
+      gap: 14px;
+      align-items:center;
+    }
+    .avatar{
+      width:64px; height:64px; border-radius: 18px;
+      background:
+        radial-gradient(120% 120% at 25% 10%, rgba(215,179,92,.25), transparent 55%),
+        linear-gradient(135deg, rgba(119,166,182,.32), rgba(94,124,115,.28)),
+        #e7efec;
+      border: 1px solid rgba(11,31,34,.12);
+      display:flex; align-items:center; justify-content:center;
+      font-weight: 700;
+      letter-spacing:.5px;
+      color: rgba(11,31,34,.70);
+      box-shadow: 0 10px 26px rgba(11,31,34,.10);
+    }
+    .profile h3{
+      margin:0;
+      font-family: Fraunces, serif;
+      font-size: 18px;
+      line-height: 1.05;
+    }
+    .profile p{
+      margin: 4px 0 0;
+      color: rgba(11,31,34,.72);
+      font-size: 13px;
+    }
+    .mini{
+      margin-top: 12px;
+      padding-top: 12px;
+      border-top: 1px solid rgba(11,31,34,.10);
+      display:grid;
+      gap: 10px;
+      font-size: 13px;
+      color: rgba(11,31,34,.76);
+    }
+    .mini b{ color: rgba(11,31,34,.88); }
+    .mini a{ color: var(--pine); text-decoration: none; font-weight: 600; }
+    .mini a:hover{ text-decoration: underline; }
+
+    /* Sections */
+    section{ padding: 44px 0; }
+    .section-head{
+      display:flex; align-items:baseline; justify-content:space-between; gap: 16px;
+      margin-bottom: 18px;
+    }
+    h2{
+      margin:0;
+      font-family: Fraunces, serif;
+      font-size: 28px;
+      letter-spacing: -0.3px;
+    }
+    .sub{
+      margin: 2px 0 0;
+      color: rgba(11,31,34,.74);
+      max-width: 72ch;
+    }
+
+    .grid3{
+      display:grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+    @media (max-width: 980px){
+      .grid3{ grid-template-columns: 1fr; }
+    }
+
+    .card{
+      background: rgba(251,250,246,.58);
+      border: 1px solid rgba(11,31,34,.10);
+      border-radius: var(--radius);
+      padding: 18px;
+      box-shadow: 0 16px 44px rgba(11,31,34,.07);
+      position:relative;
+      overflow:hidden;
+    }
+    .card::before{
+      content:"";
+      position:absolute; inset:-2px -2px auto -2px;
+      height: 70px;
+      background: radial-gradient(140px 80px at 20% 50%, rgba(119,166,182,.20), transparent 70%),
+                  radial-gradient(140px 80px at 70% 50%, rgba(202,160,122,.16), transparent 70%);
+      pointer-events:none;
+    }
+    .card > *{ position:relative; z-index:1; }
+
+    .card h3{
+      margin: 0 0 8px;
+      font-family: Fraunces, serif;
+      font-size: 18px;
+      letter-spacing: -0.2px;
+    }
+    .card p{ margin:0; color: rgba(11,31,34,.78); }
+
+    .icon{
+      width: 40px; height: 40px;
+      border-radius: 14px;
+      background: rgba(238,243,241,.58);
+      border: 1px solid rgba(11,31,34,.10);
+      display:flex; align-items:center; justify-content:center;
+      margin-bottom: 12px;
+    }
+    .icon svg{ width: 20px; height: 20px; opacity: .86; }
+
+    /* Herd cards */
+    .herd{
+      display:grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+    @media (max-width: 980px){
+      .herd{ grid-template-columns: 1fr; }
+    }
+
+    .horse-top{
+      display:flex; gap:12px; align-items:center;
+      margin-bottom: 10px;
+    }
+    .badge{
+      display:inline-flex; align-items:center;
+      padding: 6px 10px;
+      border-radius: 999px;
+      border: 1px solid rgba(11,31,34,.12);
+      background: rgba(238,243,241,.62);
+      color: rgba(11,31,34,.76);
+      font-size: 12px;
+      font-weight: 600;
+    }
+    .horse-icon{
+      width: 44px; height: 44px; border-radius: 16px;
+      background: linear-gradient(135deg, rgba(119,166,182,.26), rgba(94,124,115,.22)),
+                  radial-gradient(120% 120% at 35% 10%, rgba(215,179,92,.22), transparent 55%),
+                  #e7efec;
+      border: 1px solid rgba(11,31,34,.12);
+      display:flex; align-items:center; justify-content:center;
+      box-shadow: 0 12px 28px rgba(11,31,34,.10);
+    }
+
+    /* FAQ */
+    details{
+      background: rgba(251,250,246,.58);
+      border: 1px solid rgba(11,31,34,.10);
+      border-radius: var(--radius);
+      padding: 14px 16px;
+      box-shadow: 0 16px 44px rgba(11,31,34,.06);
+    }
+    details + details{ margin-top: 10px; }
+    summary{
+      cursor:pointer;
+      font-weight: 650;
+      color: rgba(11,31,34,.86);
+      list-style:none;
+    }
+    summary::-webkit-details-marker{ display:none; }
+    details p{ margin: 10px 0 0; color: rgba(11,31,34,.76); }
+
+    /* Contact */
+    .contact{
+      background: linear-gradient(135deg, rgba(15,42,46,.08), rgba(119,166,182,.08));
+      border-top: 1px solid rgba(11,31,34,.08);
+      border-bottom: 1px solid rgba(11,31,34,.08);
+    }
+    .contact-grid{
+      display:grid;
+      grid-template-columns: 1.1fr .9fr;
+      gap: 18px;
+      align-items: start;
+    }
+    @media (max-width: 980px){
+      .contact-grid{ grid-template-columns: 1fr; }
+    }
+    form{
+      display:grid; gap: 12px;
+    }
+    label{
+      font-size: 13px;
+      color: rgba(11,31,34,.76);
+      font-weight: 600;
+    }
+    input, textarea{
+      width:100%;
+      padding: 12px 12px;
+      border-radius: 14px;
+      border: 1px solid rgba(11,31,34,.16);
+      background: rgba(251,250,246,.75);
+      font: inherit;
+      color: var(--ink);
+      outline: none;
+      transition: border-color .12s ease, box-shadow .12s ease;
+    }
+    input:focus, textarea:focus{
+      border-color: rgba(119,166,182,.75);
+      box-shadow: 0 0 0 4px rgba(119,166,182,.20);
+    }
+    textarea{ min-height: 120px; resize: vertical; }
+
+    .fineprint{
+      font-size: 12px;
+      color: rgba(11,31,34,.68);
+      margin: 10px 0 0;
+    }
+    .fineprint a{ color: var(--pine); font-weight: 650; text-decoration:none; }
+    .fineprint a:hover{ text-decoration: underline; }
+
+    footer{
+      padding: 26px 0 40px;
+      color: rgba(11,31,34,.70);
+      font-size: 13px;
+    }
+    .foot{
+      display:flex; align-items:flex-start; justify-content:space-between;
+      gap: 16px;
+      border-top: 1px solid rgba(11,31,34,.08);
+      padding-top: 18px;
+      flex-wrap: wrap;
+    }
+    .legal{
+      max-width: 78ch;
+      color: rgba(11,31,34,.68);
+    }
+    .muted{ color: rgba(11,31,34,.68); }
+
+    /* Tiny dividers */
+    .hr{
+      height:1px;
+      background: linear-gradient(90deg, transparent, rgba(11,31,34,.12), transparent);
+      margin: 18px 0 0;
+    }
+  </style>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header>
+    <div class="wrap">
+      <div class="nav" role="navigation" aria-label="Primary">
+        <a class="brand" href="#top">
+          <span class="mark" aria-hidden="true">
+            <svg viewBox="0 0 100 100" fill="none">
+              <path d="M12 72 L36 44 L52 62 L70 38 L90 72" stroke="rgba(11,31,34,.55)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M12 74 H90" stroke="rgba(11,31,34,.35)" stroke-width="6" stroke-linecap="round"/>
+              <circle cx="74" cy="26" r="7" fill="rgba(215,179,92,.55)"/>
+            </svg>
+          </span>
+          <span>
+            <div class="title">A Quiet Whisper</div>
+            <div class="subtitle">in the Rockies • Calhan, CO</div>
+          </span>
+        </a>
+
+        <nav aria-label="Site">
+          <ul>
+            <li><a href="#approach">Approach</a></li>
+            <li><a href="#services">Sessions</a></li>
+            <li><a href="#herd">Meet the Herd</a></li>
+            <li><a href="#about">About Mary</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </nav>
+
+        <div class="nav-cta">
+          <a class="btn ghost" href="#contact" aria-label="Jump to inquiry form">Inquire</a>
+          <a class="btn primary" href="#contact" aria-label="Request a consult">Request a consult →</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="wrap">
+        <div class="hero-grid">
+          <div class="hero-card">
+            <div class="kicker">
+              <span class="pill"><span class="dot" aria-hidden="true"></span> Equine-assisted therapy</span>
+              <span class="muted">Calhan, Colorado • By appointment</span>
+            </div>
+
+            <h1>
+              A Quiet Whisper<br/>
+              <span class="hang">in the Rockies</span>
+            </h1>
+
+            <p class="lead">
+              A calm, nature-based space where you can slow down, breathe again, and begin to feel steady.
+              Sessions are guided by a licensed therapist and three remarkable horses—inviting clarity, connection,
+              and change at your pace.
+            </p>
+
+            <div class="hero-actions">
+              <a class="btn primary" href="#contact">Request a consult</a>
+              <a class="btn ghost" href="#services">See how sessions work</a>
+            </div>
+
+            <div class="trust-row" aria-label="Trust markers">
+              <div class="chip">
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M12 2l7 4v6c0 5-3 9-7 10C8 21 5 17 5 12V6l7-4z" stroke="currentColor" stroke-width="1.8"/>
+                  <path d="M9.2 12.2l1.8 1.8 3.8-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                </svg>
+                Safety-first, consent-centered
+              </div>
+              <div class="chip">
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M4 12c3-5 13-5 16 0" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                  <path d="M6.5 12c2-3.3 9-3.3 11 0" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                  <path d="M12 12v6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                </svg>
+                No horse experience needed
+              </div>
+              <div class="chip">
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M12 21s-7-4.6-7-10a4 4 0 0 1 7-2 4 4 0 0 1 7 2c0 5.4-7 10-7 10z" stroke="currentColor" stroke-width="1.8"/>
+                </svg>
+                Grounded, gentle, real
+              </div>
+            </div>
+
+            <div class="hr" aria-hidden="true"></div>
+
+            <p class="fineprint">
+              <b>Note:</b> This is a draft homepage to share with Mary. We’ll refine voice, services, and logistics when she’s home.
+            </p>
+          </div>
+
+          <aside class="side" aria-label="At a glance">
+            <div class="panel">
+              <div class="profile">
+                <div class="avatar" aria-hidden="true">MC</div>
+                <div>
+                  <h3>Mary Lee Churchill, LPC</h3>
+                  <p>Licensed Professional Counselor • Clinical Therapist (Family Care Center)</p>
+                </div>
+              </div>
+              <div class="mini">
+                <div><b>Location:</b> Calhan, Colorado (sessions outdoors, weather permitting)</div>
+                <div><b>Best first step:</b> a brief consult to see if this is a fit</div>
+                <div><b>Email:</b> <a href="mailto:hello@yourdomain.com">hello@yourdomain.com</a> <span class="muted">(update later)</span></div>
+                <div class="muted">[Add phone number + exact service area when ready]</div>
+              </div>
+            </div>
+
+            <div class="panel">
+              <h3 style="margin:0 0 8px; font-family: Fraunces, serif;">A small promise</h3>
+              <p style="margin:0; color: rgba(11,31,34,.78);">
+                You won’t be rushed. You won’t be “too much.” We’ll start where you are—then let steadiness build, one honest step at a time.
+              </p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- APPROACH -->
+    <section id="approach">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <h2>A different kind of therapy</h2>
+            <p class="sub">
+              Horses respond to what’s real—breath, energy, boundaries, intention. That honest feedback can help you notice patterns,
+              practice new skills, and feel your way into safer connection.
+            </p>
+          </div>
+        </div>
+
+        <div class="grid3">
+          <div class="card">
+            <div class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="M7 7c4-4 10-2 10 3 0 4-4 7-8 10-2-2-5-5-5-8 0-2 1-4 3-5z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3>Trauma-informed & gentle</h3>
+            <p>
+              We work in a way that honors your nervous system—steady, paced, and grounded in emotional safety.
+              <span class="muted">[Mary can tailor which modalities to name later: CBT/ACT/EMDR/etc.]</span>
+            </p>
+          </div>
+
+          <div class="card">
+            <div class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="M4 12h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                <path d="M12 4v16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                <path d="M7 7l10 10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" opacity=".6"/>
+              </svg>
+            </div>
+            <h3>“Boots on the ground”</h3>
+            <p>
+              Sessions are designed to be accessible and grounded—no riding required, and no horse experience needed.
+              We’ll always match activities to your comfort level.
+            </p>
+          </div>
+
+          <div class="card">
+            <div class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="M12 2c3 3 5 6 5 9a5 5 0 1 1-10 0c0-3 2-6 5-9z" stroke="currentColor" stroke-width="1.8"/>
+                <path d="M9 14c1 1 2 2 3 2s2-1 3-2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3>Experiential, not just talk</h3>
+            <p>
+              We can still talk—of course. But the arena and pasture also become a place to practice boundaries,
+              self-trust, and calm presence in real time.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES / SESSIONS -->
+    <section id="services">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <h2>How sessions work</h2>
+            <p class="sub">
+              Simple, supportive, and never performative. You and Mary set intentions together, then the horses help reveal what matters—without judgment.
+            </p>
+          </div>
+        </div>
+
+        <div class="grid3">
+          <div class="card">
+            <h3>1) Start with safety</h3>
+            <p>
+              We begin with orientation and consent: what feels okay today, what doesn’t, and how we’ll communicate boundaries.
+              <span class="muted">[Add exact safety protocols + waivers later]</span>
+            </p>
+          </div>
+
+          <div class="card">
+            <h3>2) Ground-based interaction</h3>
+            <p>
+              Depending on your goals, you may observe, walk alongside, practice gentle grooming, or try guided activities that build awareness and regulation.
+              There’s no “right way”—only what’s helpful.
+            </p>
+          </div>
+
+          <div class="card">
+            <h3>3) Integrate & take it with you</h3>
+            <p>
+              You’ll leave with language and practices you can actually use—what you noticed, what shifted, and what you want to try next in daily life.
+            </p>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:16px;">
+          <h3 style="margin-bottom:8px;">Common reasons people reach out</h3>
+          <p style="margin:0;">
+            Anxiety • stress and burnout • grief and loss • life transitions • relationship patterns • confidence and boundaries • “I feel stuck” •
+            learning to feel safe in your body again
+            <span class="muted">[Mary can refine this list to match her scope and preferences]</span>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- HERD -->
+    <section id="herd">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <h2>Meet the herd</h2>
+            <p class="sub">
+              Each horse brings a different kind of presence. Together, they create space for courage, softness, and honest change.
+            </p>
+          </div>
+        </div>
+
+        <div class="herd">
+          <article class="card">
+            <div class="horse-top">
+              <div class="horse-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M7 12c2-5 8-7 11-5 1 1 1 3 0 4-1 1-1 2 0 3 1 1 1 3 0 4-2 2-9 1-11-6z" stroke="rgba(11,31,34,.75)" stroke-width="1.8" stroke-linecap="round"/>
+                  <path d="M6 12c-1 2-1 4 0 6" stroke="rgba(11,31,34,.55)" stroke-width="1.8" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <div>
+                <h3 style="margin:0;">Brandy</h3>
+                <div class="badge">Young mare • Open-hearted energy</div>
+              </div>
+            </div>
+            <p>
+              Brandy is curious, bright, and ready for all ages. She brings a playful steadiness that helps people relax, practice confidence,
+              and rediscover what “safe connection” can feel like.
+              <span class="muted">[Add her age/color/fun facts later]</span>
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="horse-top">
+              <div class="horse-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M7 12c2-5 8-7 11-5 1 1 1 3 0 4-1 1-1 2 0 3 1 1 1 3 0 4-2 2-9 1-11-6z" stroke="rgba(11,31,34,.75)" stroke-width="1.8" stroke-linecap="round"/>
+                  <path d="M6 12c-1 2-1 4 0 6" stroke="rgba(11,31,34,.55)" stroke-width="1.8" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <div>
+                <h3 style="margin:0;">Dove</h3>
+                <div class="badge">Gentle • For deeper healing</div>
+              </div>
+            </div>
+            <p>
+              Dove is a little shy—especially at first—which can be quietly powerful for people doing deeper work.
+              She invites patience, tenderness, and the kind of trust that grows slowly… and lasts.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="horse-top">
+              <div class="horse-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M7 12c2-5 8-7 11-5 1 1 1 3 0 4-1 1-1 2 0 3 1 1 1 3 0 4-2 2-9 1-11-6z" stroke="rgba(11,31,34,.75)" stroke-width="1.8" stroke-linecap="round"/>
+                  <path d="M6 12c-1 2-1 4 0 6" stroke="rgba(11,31,34,.55)" stroke-width="1.8" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <div>
+                <h3 style="margin:0;">Scarlett</h3>
+                <div class="badge">Confident • Will win your heart</div>
+              </div>
+            </div>
+            <p>
+              Scarlett has a way of pulling you into the present moment—warm, direct, and impossible not to love.
+              She’s the kind of partner who helps you find your voice and feel proud of small wins.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <h2>About Mary</h2>
+            <p class="sub">
+              Calm, capable support—rooted in professional training and real human warmth.
+            </p>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3 style="margin-bottom:10px;">Mary Lee Churchill, LPC</h3>
+          <p>
+            Mary is a Licensed Professional Counselor (LPC) in Colorado and serves as a Clinical Therapist with Family Care Center. She brings a steady,
+            compassionate presence to the work—helping clients feel safe enough to be honest, and supported enough to change.
+          </p>
+          <p style="margin-top:10px;">
+            At A Quiet Whisper in the Rockies, Mary pairs evidence-informed therapy with the grounding presence of horses. Sessions are paced, collaborative,
+            and respectful of your boundaries. If you’re not sure what you need yet, that’s okay—Mary can help you find the first right step.
+          </p>
+          <p class="muted" style="margin-top:10px;">
+            [Add: Mary’s equine-therapy certification/model, specialties, populations served, insurance/self-pay details, and session length.]
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <h2>FAQ</h2>
+            <p class="sub">The questions most people ask before their first visit.</p>
+          </div>
+        </div>
+
+        <details>
+          <summary>Do I need horse experience?</summary>
+          <p>No. You don’t need horse experience—just a willingness to show up as you are. We’ll begin with a gentle orientation and go at your pace.</p>
+        </details>
+
+        <details>
+          <summary>Will I have to ride?</summary>
+          <p>Riding is not required. Sessions are designed to be “boots on the ground,” and activities are chosen based on your comfort and goals.</p>
+        </details>
+
+        <details>
+          <summary>What should I wear?</summary>
+          <p>Comfortable clothes you can move in, closed-toe shoes/boots, and layers for Colorado weather. We’ll confirm details when you schedule.</p>
+        </details>
+
+        <details>
+          <summary>Where are you located?</summary>
+          <p>Calhan, Colorado. <span class="muted">[Add directions / nearest landmark and parking notes later]</span></p>
+        </details>
+
+        <details>
+          <summary>Is this therapy or coaching?</summary>
+          <p>
+            <span class="muted">[Mary will customize this text]</span>
+            Mary is a licensed therapist, and sessions are designed to support mental health and well-being. We’ll clarify fit, scope, and next steps during your consult.
+          </p>
+        </details>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <h2>Inquire</h2>
+            <p class="sub">
+              If you’re curious—even if you’re unsure—reach out. A short message is enough.
+              We’ll respond with availability and next steps.
+            </p>
+          </div>
+        </div>
+
+        <div class="contact-grid">
+          <div class="card">
+            <h3 style="margin-bottom:10px;">Send a message</h3>
+
+            <!-- GitHub Pages is static. Easiest starter: mailto. Later: replace with Formspree/Netlify/Basin. -->
+            <form action="mailto:hello@yourdomain.com" method="post" enctype="text/plain">
+              <div>
+                <label for="name">Your name</label>
+                <input id="name" name="name" autocomplete="name" placeholder="Your name" required />
+              </div>
+
+              <div>
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required />
+              </div>
+
+              <div>
+                <label for="message">What brings you here?</label>
+                <textarea id="message" name="message" placeholder="A sentence or two is perfect."></textarea>
+              </div>
+
+              <button class="btn primary" type="submit">Send inquiry →</button>
+              <p class="fineprint">
+                Prefer email? Write to <a href="mailto:hello@yourdomain.com">hello@yourdomain.com</a>.
+                <span class="muted">[Update when domain is chosen]</span>
+              </p>
+            </form>
+          </div>
+
+          <div class="card">
+            <h3 style="margin-bottom:10px;">What happens next?</h3>
+            <p style="margin:0;">
+              You’ll get a reply with a few simple questions and options for a brief consult. No pressure—just a chance to see if this feels like a fit.
+            </p>
+
+            <div class="hr" aria-hidden="true"></div>
+
+            <h3 style="margin:18px 0 10px;">Important note</h3>
+            <p style="margin:0;">
+              This website is not monitored for urgent needs.
+              If you are in crisis or thinking about self-harm, call your local emergency number or dial/text <b>988</b> in the U.S.
+            </p>
+
+            <p class="muted" style="margin-top:12px;">
+              [Add cancellation policy, pricing, insurance/self-pay details, and a short privacy note later.]
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="wrap">
+        <div class="foot">
+          <div>
+            <div style="font-family: Fraunces, serif; font-size: 16px; margin-bottom: 6px;">A Quiet Whisper in the Rockies</div>
+            <div class="muted">Equine-assisted therapy • Calhan, Colorado</div>
+          </div>
+
+          <div class="legal">
+            <b>Draft disclaimer:</b> This page is a working draft for review and editing. It does not replace professional medical advice,
+            diagnosis, or treatment. Services, logistics, and availability will be confirmed directly with Mary.
+          </div>
+
+          <div class="muted">© <span id="year"></span> • Built with care</div>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    // Small polish: current year + optional “reduce motion” respect
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    // If user prefers reduced motion, disable smooth scroll
+    try {
+      const media = window.matchMedia("(prefers-reduced-motion: reduce)");
+      if (media.matches) document.documentElement.style.scrollBehavior = "auto";
+    } catch {}
+  </script>
+</body>
+</html>
